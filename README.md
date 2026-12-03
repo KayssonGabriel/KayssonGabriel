@@ -12,7 +12,7 @@
   <img src="assets/calendar-wave-loop-light.svg" width="720" alt="Calendário diário de contribuições no GitHub.">
 </picture>
 
-**833 contribuições** no calendário do GitHub (nov/25 a dez/26). A contagem inclui a atividade privada exibida anonimamente no perfil.
+**884 contribuições** no calendário do GitHub (nov/25 a dez/26). A contagem inclui a atividade privada exibida anonimamente no perfil.
 
 Desenvolvo ferramentas para rotinas de cartório, com foco em sincronização de dados e automação de tarefas. Meus projetos públicos incluem scripts PowerShell para suporte no Windows, sistemas distribuídos em Node.js e simuladores de concorrência em Java.
 
@@ -69,8 +69,8 @@ Cinco abordagens para coordenar leitores e escritores sobre um recurso compartil
 | ago/2026 | 31 |
 | set/2026 | 100 |
 | out/2026 | 253 |
-| nov/2026 | 348 |
-| dez/2026 | 17 |
+| nov/2026 | 377 |
+| dez/2026 | 39 |
 
 </details>
 
