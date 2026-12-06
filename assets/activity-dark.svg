@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-labelledby="title details">
-<title id="title">Contribuições por mês</title><desc id="details">896 contribuições de nov/25 a dez/26.</desc>
+<title id="title">Contribuições por mês</title><desc id="details">896 contribuições de dez/25 a dez/26.</desc>
 <style>
 @media (prefers-reduced-motion: no-preference) {
   .bar { transform-origin: center bottom; transform-box: fill-box; animation: grow .75s ease-out both; }
@@ -8,63 +8,61 @@
 </style>
 <rect x="1" y="1" width="718" height="298" rx="20" fill="#111F1D" stroke="#3D6053"/>
 <text x="38" y="57" fill="#F0F6EB" font-size="38" font-family="Georgia, Times New Roman, serif" font-weight="700" text-anchor="start" letter-spacing="0">Contribuições por mês</text>
-<text x="40" y="93" fill="#A8C3B6" font-size="25" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="start" letter-spacing="0">nov/25 a dez/26</text>
+<text x="40" y="93" fill="#A8C3B6" font-size="25" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="start" letter-spacing="0">dez/25 a dez/26</text>
 <text x="679" y="59" fill="#86E3B6" font-size="50" font-family="system-ui, Segoe UI, Arial, sans-serif" font-weight="700" text-anchor="end" letter-spacing="0">896</text>
 <text x="679" y="94" fill="#A8C3B6" font-size="25" font-family="system-ui, Segoe UI, Arial, sans-serif" font-weight="400" text-anchor="end" letter-spacing="0">no período</text>
 <path d="M40 116L680 116" fill="none" stroke="#3D6053"/>
 <path d="M40 153L680 153" fill="none" stroke="#3D6053"/>
 <path d="M40 196L680 196" fill="none" stroke="#3D6053"/>
 <path d="M40 240L680 240" fill="none" stroke="#3D6053"/>
-<rect x="44" y="237" width="20" height="3" rx="1" fill="#3D6053" stroke="none"/>
-<text x="54" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">nov</text>
 <g class="bar">
-<rect x="89" y="237" width="24" height="3" rx="1.5" fill="#86E3B6" stroke="none"/>
+<rect x="42" y="237" width="24" height="3" rx="1.5" fill="#86E3B6" stroke="none"/>
 </g>
-<text x="101" y="228" fill="#F0F6EB" font-size="24" font-family="system-ui, Segoe UI, Arial, sans-serif" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
-<text x="101" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">dez</text>
-<rect x="138" y="237" width="20" height="3" rx="1" fill="#3D6053" stroke="none"/>
-<text x="148" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">jan</text>
-<rect x="185" y="237" width="20" height="3" rx="1" fill="#3D6053" stroke="none"/>
-<text x="195" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">fev</text>
-<rect x="232" y="237" width="20" height="3" rx="1" fill="#3D6053" stroke="none"/>
-<text x="242" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">mar</text>
+<text x="54" y="228" fill="#F0F6EB" font-size="24" font-family="system-ui, Segoe UI, Arial, sans-serif" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<text x="54" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">dez</text>
+<rect x="95" y="237" width="20" height="3" rx="1" fill="#3D6053" stroke="none"/>
+<text x="105" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">jan</text>
+<rect x="146" y="237" width="20" height="3" rx="1" fill="#3D6053" stroke="none"/>
+<text x="156" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">fev</text>
+<rect x="197" y="237" width="20" height="3" rx="1" fill="#3D6053" stroke="none"/>
+<text x="207" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">mar</text>
 <g class="bar">
-<rect x="277" y="224" width="24" height="16" rx="5" fill="#86E3B6" stroke="none"/>
+<rect x="246" y="224" width="24" height="16" rx="5" fill="#86E3B6" stroke="none"/>
 </g>
-<text x="289" y="215" fill="#F0F6EB" font-size="24" font-family="system-ui, Segoe UI, Arial, sans-serif" font-weight="600" text-anchor="middle" letter-spacing="0">69</text>
-<text x="289" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">abr</text>
+<text x="258" y="215" fill="#F0F6EB" font-size="24" font-family="system-ui, Segoe UI, Arial, sans-serif" font-weight="600" text-anchor="middle" letter-spacing="0">69</text>
+<text x="258" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">abr</text>
 <g class="bar">
-<rect x="324" y="237" width="24" height="3" rx="1.5" fill="#86E3B6" stroke="none"/>
+<rect x="297" y="237" width="24" height="3" rx="1.5" fill="#86E3B6" stroke="none"/>
 </g>
-<text x="336" y="228" fill="#F0F6EB" font-size="24" font-family="system-ui, Segoe UI, Arial, sans-serif" font-weight="600" text-anchor="middle" letter-spacing="0">10</text>
-<text x="336" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">mai</text>
-<rect x="374" y="237" width="20" height="3" rx="1" fill="#3D6053" stroke="none"/>
-<text x="384" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">jun</text>
+<text x="309" y="228" fill="#F0F6EB" font-size="24" font-family="system-ui, Segoe UI, Arial, sans-serif" font-weight="600" text-anchor="middle" letter-spacing="0">10</text>
+<text x="309" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">mai</text>
+<rect x="350" y="237" width="20" height="3" rx="1" fill="#3D6053" stroke="none"/>
+<text x="360" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">jun</text>
 <g class="bar">
-<rect x="419" y="237" width="24" height="3" rx="1.5" fill="#86E3B6" stroke="none"/>
+<rect x="399" y="237" width="24" height="3" rx="1.5" fill="#86E3B6" stroke="none"/>
 </g>
-<text x="431" y="228" fill="#F0F6EB" font-size="24" font-family="system-ui, Segoe UI, Arial, sans-serif" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
-<text x="431" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">jul</text>
+<text x="411" y="228" fill="#F0F6EB" font-size="24" font-family="system-ui, Segoe UI, Arial, sans-serif" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="411" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">jul</text>
 <g class="bar">
-<rect x="466" y="233" width="24" height="7" rx="3.5" fill="#86E3B6" stroke="none"/>
+<rect x="450" y="233" width="24" height="7" rx="3.5" fill="#86E3B6" stroke="none"/>
 </g>
-<text x="478" y="224" fill="#F0F6EB" font-size="24" font-family="system-ui, Segoe UI, Arial, sans-serif" font-weight="600" text-anchor="middle" letter-spacing="0">31</text>
-<text x="478" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">ago</text>
+<text x="462" y="224" fill="#F0F6EB" font-size="24" font-family="system-ui, Segoe UI, Arial, sans-serif" font-weight="600" text-anchor="middle" letter-spacing="0">31</text>
+<text x="462" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">ago</text>
 <g class="bar">
-<rect x="513" y="216" width="24" height="24" rx="5" fill="#86E3B6" stroke="none"/>
+<rect x="501" y="216" width="24" height="24" rx="5" fill="#86E3B6" stroke="none"/>
 </g>
-<text x="525" y="207" fill="#F0F6EB" font-size="24" font-family="system-ui, Segoe UI, Arial, sans-serif" font-weight="600" text-anchor="middle" letter-spacing="0">100</text>
-<text x="525" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">set</text>
+<text x="513" y="207" fill="#F0F6EB" font-size="24" font-family="system-ui, Segoe UI, Arial, sans-serif" font-weight="600" text-anchor="middle" letter-spacing="0">100</text>
+<text x="513" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">set</text>
 <g class="bar">
-<rect x="560" y="180" width="24" height="60" rx="5" fill="#86E3B6" stroke="none"/>
+<rect x="552" y="180" width="24" height="60" rx="5" fill="#86E3B6" stroke="none"/>
 </g>
-<text x="572" y="171" fill="#F0F6EB" font-size="24" font-family="system-ui, Segoe UI, Arial, sans-serif" font-weight="600" text-anchor="middle" letter-spacing="0">253</text>
-<text x="572" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">out</text>
+<text x="564" y="171" fill="#F0F6EB" font-size="24" font-family="system-ui, Segoe UI, Arial, sans-serif" font-weight="600" text-anchor="middle" letter-spacing="0">253</text>
+<text x="564" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">out</text>
 <g class="bar">
-<rect x="607" y="151" width="24" height="89" rx="5" fill="#FFD197" stroke="none"/>
+<rect x="603" y="151" width="24" height="89" rx="5" fill="#FFD197" stroke="none"/>
 </g>
-<text x="619" y="142" fill="#F0F6EB" font-size="24" font-family="system-ui, Segoe UI, Arial, sans-serif" font-weight="600" text-anchor="middle" letter-spacing="0">377</text>
-<text x="619" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">nov</text>
+<text x="615" y="142" fill="#F0F6EB" font-size="24" font-family="system-ui, Segoe UI, Arial, sans-serif" font-weight="600" text-anchor="middle" letter-spacing="0">377</text>
+<text x="615" y="272" fill="#A8C3B6" font-size="23" font-family="Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0">nov</text>
 <g class="bar">
 <rect x="654" y="228" width="24" height="12" rx="5" fill="#86E3B6" stroke="none"/>
 </g>
