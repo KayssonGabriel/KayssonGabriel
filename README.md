@@ -12,7 +12,7 @@
   <img src="assets/calendar-wave-loop-light.svg" width="720" alt="Calendário diário de contribuições no GitHub.">
 </picture>
 
-**1.109 contribuições** no calendário do GitHub (dez/25 a dez/26). A contagem inclui a atividade privada exibida anonimamente no perfil.
+**1.109 contribuições** no calendário do GitHub (dez/25 a jan/27). A contagem inclui a atividade privada exibida anonimamente no perfil.
 
 Desenvolvo ferramentas para rotinas de cartório, com foco em sincronização de dados e automação de tarefas. Meus projetos públicos incluem scripts PowerShell para suporte no Windows, sistemas distribuídos em Node.js e simuladores de concorrência em Java.
 
@@ -49,7 +49,7 @@ Cinco abordagens para coordenar leitores e escritores sobre um recurso compartil
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="720" alt="Gráfico de contribuições por mês, de dez/25 a dez/26.">
+  <img src="assets/activity-light.svg" width="720" alt="Gráfico de contribuições por mês, de dez/25 a jan/27.">
 </picture>
 
 <details>
@@ -70,6 +70,7 @@ Cinco abordagens para coordenar leitores e escritores sobre um recurso compartil
 | out/2026 | 253 |
 | nov/2026 | 377 |
 | dez/2026 | 267 |
+| jan/2027 | 0 |
 
 </details>
 
